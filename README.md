@@ -1,9 +1,9 @@
 # wax-permission-visualizer-and-editor
 
 > **Trust label:** `educational-reference`  
-> **Status:** Passes **1–19** (2026-10-30)
+> **Status:** Passes **1–19** (2026-10-30) · updateauth pass 2026-12-16
 
-Permission tree visualizer + risk analysis for WAX.
+Permission tree visualizer + risk analysis for WAX. `lib/updateauth.ts` refuses an owner with a parent, an owner that cannot meet its threshold, `deleteauth` of owner or active, and `linkauth` of `eosio::updateauth`. None of those actions are broadcast. The course is [docs/UPDATEAUTH.md](docs/UPDATEAUTH.md).
 
 ```bash
 npm install && npm test && npm run build && npm run dev
