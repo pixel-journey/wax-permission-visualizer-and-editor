@@ -1,9 +1,9 @@
 # wax-permission-visualizer-and-editor
 
 > **Trust label:** `educational-reference`  
-> **Status:** Passes **1–19** (2026-10-30) · updateauth pass 2026-12-16 · linkauth shapes 2026-12-22 · submittable updateauth 2026-12-27
+> **Status:** Passes **1–19** (2026-10-30) · updateauth pass 2026-12-16 · linkauth shapes 2026-12-22 · submittable updateauth / deleteauth 2026-12-27
 
-Permission tree visualizer + risk analysis for WAX. `lib/updateauth.ts` refuses an owner with a parent, an owner that cannot meet its threshold, `deleteauth` of owner or active, and `linkauth` of `eosio::updateauth`. `lib/updateauthAction.ts` turns a passing preview into the unsigned `eosio::updateauth` body (`auth` object). `lib/linkauthShape.ts` builds unsigned `linkauth` / `unlinkauth` bodies. None of those actions are broadcast. Courses: [docs/UPDATEAUTH.md](docs/UPDATEAUTH.md) · [docs/UPDATEAUTH-SUBMIT.md](docs/UPDATEAUTH-SUBMIT.md) · [docs/LINKAUTH.md](docs/LINKAUTH.md).
+Permission tree visualizer + risk analysis for WAX. `lib/updateauth.ts` refuses an owner with a parent, an owner that cannot meet its threshold, `deleteauth` of owner or active, and `linkauth` of `eosio::updateauth`. `lib/updateauthAction.ts` turns a passing preview into the unsigned `eosio::updateauth` body (`auth` object). `lib/deleteauthAction.ts` builds unsigned `deleteauth` for custom permissions only. `lib/linkauthShape.ts` builds unsigned `linkauth` / `unlinkauth` bodies. None of those actions are broadcast. Courses: [docs/UPDATEAUTH.md](docs/UPDATEAUTH.md) · [docs/UPDATEAUTH-SUBMIT.md](docs/UPDATEAUTH-SUBMIT.md) · [docs/DELETEAUTH-SUBMIT.md](docs/DELETEAUTH-SUBMIT.md) · [docs/LINKAUTH.md](docs/LINKAUTH.md).
 
 ```bash
 npm install && npm test && npm run build && npm run dev
